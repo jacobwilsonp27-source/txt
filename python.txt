@@ -1,0 +1,103 @@
+	# START STEP INCRE
+a,b,c=map(int,input().split())
+for i in range(a,c+1,b):
+    print(i)
+
+
+	# LIST VALID
+g=list(map(int,input().split()))
+k=int(input())
+if k>0:
+    for i in range (0,len(g),k):
+        print(g[i:i+k])
+else:
+    print("Invalid batch size")
+
+
+	# colors in str
+colors = input().split(", ")
+letter = input()
+
+result = [c for c in colors if letter in c and len(c) > 5]
+print(result)
+
+
+	# ADD TWO LIST
+s=list(map(int,input().split(",")))
+d=list(map(int,input().split(",")))
+b=tuple(a+b for a,b in zip(s,d))
+print (b)
+
+
+	# dict square
+n=int(input())
+g={x:x**2 for x in range(1,n+1)}
+print("Result",g)
+
+
+	# int in tuple?
+t=tuple(map(int,input().split()))
+n=int(input())
+print("Values ",t)
+if n in t:
+    print("Found",n)
+else:
+    print("Not found")
+
+
+	# SUM OF EVEN NUMBERS
+n=int(input())
+h=[i for i in range(1,n+1) if i%2==0]
+j=sum(h)
+for j in h:
+    print(j)
+print("The Sum of Even Numbers: ",j)
+    
+
+	# Factorial
+def fact(n):
+    if n<=0:
+        return 1
+    else:
+        return n*fact(n-1)
+o=int(input())
+print(fact(o))
+
+
+	# OLdest student
+de=int(input())
+d=""
+ma=0
+for i in range(de):
+    v=input()
+    h=int(input())
+    if h>ma:
+        ma=h
+        d=v
+print("The oldest student is ",d)
+
+
+	#set
+nums = list(map(int, input().split()))
+unique_nums = (dict.fromkeys(nums))
+result = ''.join(map(str, unique_nums))
+print(result)
+
+	(or)
+
+nums = list(map(int, input().split()))
+unique_nums = []
+for num in nums:
+    if num not in unique_nums:
+        unique_nums.append(num)
+result = ''.join(map(str,unique_nums))
+
+print(result)
+
+
+	#
+
+
+
+
+
